@@ -1,0 +1,6 @@
+Supplier_ID,Supplier_Name,Region,Reliability_Tier,Base_Lead_Time_Days,Delay_Variance_Days
+S1,"North Distributors",North,High,4,1
+S2,"East Pharma Supply",East,Medium,6,2
+S3,"West Coast Logistics",West,Low,9,3.5
+S4,"Central Wholesale",Central,High,5,1.2
+S5,"South Regional Distributors",South,Medium,7,2.5

@@ -1,0 +1,36 @@
+Medicine_ID,Medicine_Name,Category,Climate_Sensitivity,Unit_Price_INR,Base_Daily_Demand,Shelf_Life_Days,Primary_Supplier_ID,Backup_Supplier_ID,Climate_Sensitivity_Coefficient,Safety_Stock_Buffer,Average_Daily_Demand,Demand_StdDev,Primary_Lead_Time_Days,Primary_Reliability_Tier,Backup_Lead_Time_Days,Backup_Reliability_Tier,Safety_Stock,Reorder_Point
+M1,"Bronchodilator Cough Syrup",Respiratory,High,85,8,545,S1,S3,0.316,1.24,10.006569343065694,4.567271372138787,4,High,9,Low,6,47
+M2,"Salbutamol Inhaler",Respiratory,High,150,5,730,S2,S1,0.266,1.21,6.053649635036496,3.111079383600476,6,Medium,4,High,4,41
+M3,"Cough Lozenges",Respiratory,Medium,40,15,545,S3,S5,0.186,1.36,18.687591240875918,7.16378355971045,9,Low,7,Medium,10,179
+M4,"Antitussive Syrup",Respiratory,Medium,95,10,545,S4,S3,0.17,1.25,12.395255474452554,5.215590732038668,5,High,9,Low,7,69
+M5,"Respiratory Support Tablets",Respiratory,Low,120,6,730,S5,S2,0.026,1.45,6.973357664233577,3.388947126229625,7,Medium,6,Medium,5,54
+M6,"Paracetamol 500mg",Fever/Infection,Medium,15,45,1095,S1,S2,0.198,1.35,53.54580291970803,17.36537403197854,4,High,6,Medium,24,239
+M7,"Ibuprofen 400mg",Fever/Infection,High,25,25,1095,S2,S5,0.314,1.52,27.935766423357663,10.106328215989825,6,Medium,7,Medium,16,184
+M8,Azithromycin,Fever/Infection,High,110,12,730,S3,S4,0.318,1.47,13.192153284671534,5.407245424696917,9,Low,5,High,8,127
+M9,Amoxicillin,Fever/Infection,Medium,90,18,730,S4,S2,0.113,1.29,19.583029197080293,7.327753433393075,5,High,6,Medium,10,108
+M10,"Immune Support Tablets",Fever/Infection,Low,180,10,1095,S5,S1,0.047,1.52,10.797080291970802,4.528878626176184,7,Medium,4,High,7,83
+M11,"Cetirizine Tablets",Allergy,High,20,20,1095,S1,S5,0.256,1.51,22.03558394160584,8.332040479114845,4,High,7,Medium,13,102
+M12,"Loratadine Tablets",Allergy,High,35,14,1095,S2,S4,0.339,1.32,15.007664233576644,6.128359869427669,6,Medium,5,High,9,100
+M13,"Antihistamine Nasal Spray",Allergy,Low,110,6,545,S3,S2,0.059,1.28,6.50492700729927,3.192431131682454,9,Low,6,Medium,5,64
+M14,"Allergy Eye Drops",Allergy,Medium,75,8,365,S4,S1,0.182,1.46,9.455839416058394,4.241292103109995,5,High,4,High,7,55
+M15,"Vitamin C Tablets",Allergy,Low,60,22,1095,S5,S4,0.047,1.21,24.695620437956205,8.770275909629602,7,Medium,5,High,11,184
+M16,"ORS Sachets",Dehydration,High,10,40,730,S1,S4,0.234,1.24,39.97025547445256,15.461402417287893,4,High,5,High,20,180
+M17,"Electrolyte Powder",Dehydration,High,150,15,545,S2,S3,0.283,1.15,14.779014598540146,6.412557644401271,6,Medium,9,Low,8,97
+M18,"Isotonic Rehydration Drink",Dehydration,Medium,45,20,365,S3,S1,0.106,1.5,21.14397810218978,8.649883145025175,9,Low,4,High,13,204
+M19,"Glucose Powder",Dehydration,Medium,55,18,730,S4,S5,0.183,1.45,17.994525547445257,7.635971152508785,5,High,7,Medium,12,102
+M20,"General Multivitamin Syrup",Dehydration,Low,130,7,545,S5,S3,0.058,1.47,7.336131386861314,3.738945401932889,7,Medium,9,Low,6,58
+M21,"Antifungal Cream",Skin,Medium,95,10,730,S1,S3,0.176,1.5,11.314233576642335,4.917551466513759,4,High,9,Low,8,54
+M22,"Calamine Lotion",Skin,Medium,65,12,730,S2,S1,0.135,1.36,13.549452554744526,5.6117722057497215,6,Medium,4,High,8,90
+M23,"Prickly Heat Powder",Skin,High,80,16,545,S3,S5,0.346,1.41,17.281204379562045,6.9447755656109065,9,Low,7,Medium,10,166
+M24,"Moisturizing Lotion",Skin,Low,140,8,730,S4,S3,0.074,1.21,9.50675182481752,4.277509663126276,5,High,9,Low,6,54
+M25,"Antiseptic Cream",Skin,Low,45,9,730,S5,S2,0.067,1.2,9.752372262773722,4.363041640040323,7,Medium,6,Medium,6,75
+M26,"ORS + Zinc Tablets",Gastrointestinal,High,35,22,730,S1,S2,0.229,1.45,25.89416058394161,9.425170592072456,4,High,6,Medium,14,118
+M27,"Antidiarrheal Tablets",Gastrointestinal,Medium,28,18,1095,S2,S5,0.147,1.36,18.39434306569343,7.078585612378471,6,Medium,7,Medium,10,121
+M28,"Antacid Tablets",Gastrointestinal,Medium,22,30,1095,S3,S4,0.104,1.4,33.09361313868613,11.578398554949366,9,Low,5,High,17,315
+M29,"Probiotic Capsules",Gastrointestinal,Low,180,8,545,S4,S2,0.029,1.49,8.535036496350365,3.887758902167627,5,High,6,Medium,6,49
+M30,"Digestive Enzyme Tablets",Gastrointestinal,Low,95,10,730,S5,S1,0.061,1.44,10.657481751824818,4.502156066159257,7,Medium,4,High,7,82
+M31,"Antimalarial Tablets",Vector-related,High,65,6,1095,S1,S5,0.312,1.4,6.610401459854015,3.64347436913118,4,High,7,Medium,6,33
+M32,"Fever Supportive Care",Vector-related,High,120,9,545,S2,S4,0.345,1.4,10.463321167883212,5.269634757305783,6,Medium,5,High,8,71
+M33,"Mosquito Repellent Cream",Vector-related,Medium,85,14,730,S3,S2,0.133,1.29,14.88558394160584,6.536366337154143,9,Low,6,Medium,9,143
+M34,"Electrolyte Recovery Tablets",Vector-related,Medium,250,5,545,S4,S1,0.137,1.16,5.211131386861314,2.9080550655958355,5,High,4,High,4,31
+M35,"Vector Fever Support Pack",Vector-related,Low,300,4,545,S5,S4,0.048,1.35,4.314233576642335,2.5423907340266667,7,Medium,5,High,4,35
