@@ -40,7 +40,7 @@ The simulation covers 5 locations, 35 medicines, 5 suppliers, and 1,096 days (20
 ## 1️⃣ Business Overview
 Provides a high-level summary of potential vs. actual demand, revenue leakage, stockout impact, and operational health across the network.
 
-![Business Overview](Screenshots/01_Business%20Overview.png)
+![Business Overview](Screenshots/01_Business Overview.png)
 
 ## 2️⃣ Revenue Leakage
 Analyzes lost revenue by location × category, stockout fulfillment breakdown, and the top loss pockets across cities.
